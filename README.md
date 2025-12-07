@@ -14,7 +14,7 @@ A responsive React.js web application that lists the most starred GitHub reposit
 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/hamiezann/technical_assessment.git
 cd github-trending-repos
 ```
 
