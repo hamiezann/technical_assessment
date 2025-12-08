@@ -1,6 +1,6 @@
 # GitHub Trending Repos App
 
-A responsive React.js web application that lists the most starred GitHub repositories created in the last 10 days. Built with Vite, TailwindCSS, and React hooks, this app demonstrates modern frontend best practices including reusable components, service layer separation, and infinite scroll pagination.
+A responsive React.js web application that lists the most starred GitHub repositories created in the last 10 days. Built with Vite, TailwindCSS, and React hooks.
 
 ## Getting Started
 

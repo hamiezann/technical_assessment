@@ -5,12 +5,12 @@ export async function fetchRepoList(page = 1) {
 
   const url = `https://api.github.com/search/repositories?q=created:>${totalDay}&sort=stars&order=desc&page=${page}`;
   const response = await fetch(url);
-  if (!response.ok) {
-    // console.log("data fetch:", response);
-    throw new Error("Failed to fetch github repos");
-  }
+
   if (response.status === 403) {
     throw new Error("Rate limit exceeded. Please wait a minute");
+  }
+  if (!response.ok) {
+    throw new Error("Failed to fetch github repos");
   }
   return response.json();
 }
