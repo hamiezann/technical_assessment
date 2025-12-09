@@ -1,4 +1,4 @@
-# GitHub Trending Repos App
+# GitHub Trending Repos App by MUHAMMAD HAMIEZAN
 
 A responsive React.js web application that lists the most starred GitHub repositories created in the last 10 days. Built with Vite, TailwindCSS, and React hooks.
 
